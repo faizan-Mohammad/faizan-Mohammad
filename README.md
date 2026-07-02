@@ -49,7 +49,7 @@ An web application designed to help users make safer travel decisions using traf
 
 ### ✍️ Textify
 
-An app that uses Tesseract OCR to detext what the user hand writes on an app and then convert it to text that can be copied and pasted.
+An app that uses Tesseract OCR to detect what the user hand writes on an app and then convert it to text that can be copied and pasted.
 
 **Tech Used**
 
