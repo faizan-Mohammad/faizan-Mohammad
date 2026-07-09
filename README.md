@@ -38,16 +38,17 @@ Currently, I'm expanding my skills in:
 
 ## 📌 Featured Projects
 
-### 🚦 Road Safety App
+### 🚦 [Road Safety App](https://github.com/faizan-Mohammad/crash-map)
 
-An web application designed to help users make safer travel decisions using traffic and crash data.
+An web application designed to help users make safer travel decisions using traffic and crash data from VDOT.
 
 **Tech Used**
 
 * HTML
 * CSS
+* Python
 
-### ✍️ Textify
+### ✍️ [Textify](https://github.com/faizan-Mohammad/Textify)
 
 An app that uses Tesseract OCR to detect what the user hand writes on an app and then convert it to text that can be copied and pasted.
 
